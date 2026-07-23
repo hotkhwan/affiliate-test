@@ -1,0 +1,24 @@
+# repository-bootstrap — affiliate-test
+
+- state: blocked
+- plan: `/tmp/affiliate-platform-revised-plan-v2.md` sections 1, 5 (steps 27-31), 7.1, 10, and 11
+- done:
+  - prepared a local governance-only public-repository scaffold under `/tmp/affiliate-test-bootstrap`
+  - documented cross-repository test authority and C1/TEST-CI/D4 activation gates
+  - documented namespace, credential, exact-SHA, and evidence boundaries
+  - added all-rights-reserved NOTICE, private security disclosure guidance, and defensive ignores
+  - added a reproducible read-only repository hygiene checker
+  - intentionally added no executable tests, endpoint, schema, manifest, fixture, credential, secret, LICENSE, CI workflow, or remote
+- local-validation:
+  - `bash -n scripts/check-hygiene.sh`
+  - `bash scripts/check-hygiene.sh` (tracked paths, ignore probes, adversarial detector probes, secret heuristic, refs, remotes, whitespace, strict object integrity, clean tree)
+  - prohibited build/deploy/apply commands = NOT RUN
+- ci-validation: not-applicable; TEST-CI is a later reviewed deployment slice and the remote repository does not yet exist
+- blockers:
+  - `/home/ioc/affiliate-test` was not writable/creatable in the current sandbox; prepared under `/tmp/affiliate-test-bootstrap`
+  - `hotkhwan/affiliate-test` does not exist and no GitHub mutation is authorized in this task
+- next:
+  - create the public GitHub repository through separately approved owner/admin mutation
+  - copy this clean repository into `/home/ioc/affiliate-test` without changing the bootstrap commit
+  - add the approved remote, push `main` and `develop`, then configure protection and security reporting
+  - do not add tests before the C1, TEST-CI, and D4 gates pass

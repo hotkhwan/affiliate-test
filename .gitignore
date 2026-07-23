@@ -1,0 +1,87 @@
+# Environment and local configuration
+.env
+.env.*
+*.env
+*.env.*
+*.local
+
+# Secrets and credentials
+secret/
+secrets/
+credentials/
+private/
+*.secret
+*.secrets.*
+*.token
+*.credentials
+*.credentials.*
+*.password
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+id_ecdsa*
+age-identity*
+age-keys*
+*.age-identity
+*.agekey
+.npmrc
+.netrc
+_netrc
+.pypirc
+.git-credentials
+.docker/
+*.dockerconfigjson
+.aws/
+.azure/
+.gnupg/
+.config/gcloud/application_default_credentials.json
+.config/gh/hosts.yml
+.config/glab-cli/config.yml
+.config/containers/auth.json
+.config/rclone/rclone.conf
+.config/sops/age/keys.txt
+
+# Kubernetes and cluster access
+.kube/
+kubeconfig
+kubeconfig.*
+*.kubeconfig
+admin.conf
+k3s.yaml
+
+# Rendered runtime/deployment material
+rendered/
+rendered-manifests/
+*.rendered.yaml
+*.rendered.yml
+manifest.rendered.*
+
+# Raw or potentially sensitive test/CI evidence
+artifacts/
+evidence/
+test-evidence/
+test-results/
+playwright-report/
+blob-report/
+*.har
+*.pcap
+*.pcapng
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+.cache/
+tmp/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
